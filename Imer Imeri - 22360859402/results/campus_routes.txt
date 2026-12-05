@@ -1,0 +1,32 @@
+============================================================================
+BTÜ Mimar Sinan Yerleşkesi ve Yıldırım Çevresi Yol Ağı En Kısa Yol Raporu
+Toplam Düğüm (V): 22 | Toplam Yönlü Kenar (E): 70
+============================================================================
+
+[1] Mimar Sinan Metro İstasyonu (0)  --->  E Blok (Merkezi Laboratuvarlar) (11)
+    Toplam En Kısa Süre : 8 dk 50 sn (530 sn)
+    Güzergâh Adımları   :
+      1. Mimar Sinan Metro İstasyonu -> Güney Kapısı (Ankara Yolu)  [240 sn]
+      2. Güney Kapısı (Ankara Yolu) -> BTÜ Teknokent / BUTEKOM  [155 sn]
+      3. BTÜ Teknokent / BUTEKOM -> E Blok (Merkezi Laboratuvarlar)  [135 sn]
+
+[2] KYK Erkek Öğrenci Yurdu (Yıldırım) (19)  --->  A Blok (MDBF - Bilgisayar / Elektrik) (7)
+    Toplam En Kısa Süre : 8 dk 40 sn (520 sn)
+    Güzergâh Adımları   :
+      1. KYK Erkek Öğrenci Yurdu (Yıldırım) -> Doğu Giriş Kapısı (Eğitim Cd.)  [180 sn]
+      2. Doğu Giriş Kapısı (Eğitim Cd.) -> Kapalı Spor Salonu  [120 sn]
+      3. Kapalı Spor Salonu -> E Blok (Merkezi Laboratuvarlar)  [105 sn]
+      4. E Blok (Merkezi Laboratuvarlar) -> A Blok (MDBF - Bilgisayar / Elektrik)  [115 sn]
+
+[3] BTÜ Teknokent / BUTEKOM (16)  --->  Merkez Kütüphane (6)
+    Toplam En Kısa Süre : 5 dk 40 sn (340 sn)
+    Güzergâh Adımları   :
+      1. BTÜ Teknokent / BUTEKOM -> E Blok (Merkezi Laboratuvarlar)  [135 sn]
+      2. E Blok (Merkezi Laboratuvarlar) -> A Blok (MDBF - Bilgisayar / Elektrik)  [115 sn]
+      3. A Blok (MDBF - Bilgisayar / Elektrik) -> Merkez Kütüphane  [90 sn]
+
+[4] Arabayatağı Metro İstasyonu (1)  --->  Kapalı Spor Salonu (15)
+    Toplam En Kısa Süre : 6 dk 30 sn (390 sn)
+    Güzergâh Adımları   :
+      1. Arabayatağı Metro İstasyonu -> Doğu Giriş Kapısı (Eğitim Cd.)  [270 sn]
+      2. Doğu Giriş Kapısı (Eğitim Cd.) -> Kapalı Spor Salonu  [120 sn]
